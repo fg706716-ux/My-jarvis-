@@ -37,6 +37,9 @@
   <script>
     document.getElementById("jarvisButton").addEventListener("click", () => {
       document.getElementById("message").textContent = "Jarvis taiyaar hai!";
+    const awaaz = new SpeechSynthesisUtterance("नमस्ते सर, जार्विस तैयार है।");
+awaaz.lang = "hi-IN";
+speechSynthesis.speak(awaaz);
     });
   </script>
 </body>

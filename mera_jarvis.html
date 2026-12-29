@@ -31,13 +31,13 @@
     <h1>Mera Jarvis</h1>
     <h2>Jarvis</h2>
     <p>Tap karein</p>
-    <button id="jarvisButton" type="button">Button dabayein</button>
+    <button id="jarvisButton" type="button">activate Jarvis</button>
     <p id="message" aria-live="polite"></p>
   </main>
   <script>
     document.getElementById("jarvisButton").addEventListener("click", () => {
       document.getElementById("message").textContent = "Jarvis taiyaar hai!";
-    const awaaz = new SpeechSynthesisUtterance("नमस्ते सर, जार्विस तैयार है।");
+    const awaaz = new SpeechSynthesisUtterance("hello naitik sir, jarvis taiyar hai");
 awaaz.lang = "hi-IN";
 speechSynthesis.speak(awaaz);
     });
